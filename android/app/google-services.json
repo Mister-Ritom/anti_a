@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "50168710726",
+    "project_id": "anti-a",
+    "storage_bucket": "anti-a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:50168710726:android:d0fe0ddafa23f90beaec47",
+        "android_client_info": {
+          "package_name": "com.example.anti_a"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "50168710726-m0baqatqpelodsjq8nh44467l0visesp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBa-iSokAlm6ahoe0b8NwuWfU6pC-S5fes"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "50168710726-m0baqatqpelodsjq8nh44467l0visesp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "50168710726-34oncoll2heob8h1hmr1knb67hn6qgd1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "me.ritom.anti"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
